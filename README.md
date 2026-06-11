@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/starkbrothers-superview-sh-standalone-badge.png)](https://mseep.ai/app/starkbrothers-superview-sh-standalone)
+
 <div align="center">
 
 # Clear-Code
